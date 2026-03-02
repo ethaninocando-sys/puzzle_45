@@ -1,0 +1,3 @@
+# Product scraper dependencies.
+# After pip install, run: playwright install chromium
+playwright>=1.40.0,<2
